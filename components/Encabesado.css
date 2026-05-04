@@ -1,0 +1,14 @@
+.box{
+    display: flex;
+    
+}
+.titulo{
+    font-family: var(--font-roboto);
+    font-size: 16px;
+    font-weight: 700;
+}
+.num{
+    font-family: var(--font-roboto);
+    font-size: 14px;
+    font-weight: 500;
+}

@@ -1,0 +1,29 @@
+.line{
+    display: flex;
+    align-items: center;
+    gap: 85px;
+    background-color: #29292E;
+    border-radius: 5px;
+}
+.line_i{
+    display: flex;
+    gap: 16px; 
+    justify-content: center;
+    align-items: center;
+}
+
+.des{
+    display: flex;
+    flex-direction: column;
+    font-family: var(--font-roboto);
+}
+.ejer{
+    font-size: 18px;
+    color: #FFFFFF;
+    font-weight: 700;
+}
+.d_ejer{
+    font-size: 14px;
+    color: #C4C4CC;
+    font-weight: 400;
+}
