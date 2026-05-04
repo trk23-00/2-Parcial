@@ -4,6 +4,7 @@
     gap: 85px;
     background-color: #29292E;
     border-radius: 5px;
+    min-height: 86px;
 }
 .line_i{
     display: flex;

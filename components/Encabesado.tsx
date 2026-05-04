@@ -1,5 +1,5 @@
 import React from 'react'
-
+import "@/components/Encabesado.css"
 export default function () {
   return (
     <div className='box'>
